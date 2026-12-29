@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+teste_real/
+
+# Configuração particular do Claude Code/agentes, não faz parte do projeto em si.
+.claude/
+.agents/
