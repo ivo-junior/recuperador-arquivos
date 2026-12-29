@@ -22,7 +22,7 @@ Implementado (T0-T8 do `tasks.md` da feature): `fat.py` (parsing puro: detecçã
 - Teste real (NTFS) feito em 2026-12-28 (`scripts/teste_real.py`, terminal administrador do usuário — esta sessão não tem privilégio de admin). Achou, classificou e recuperou 3/3 arquivos; tamanho sempre exato. Detalhes em `LEARNINGS.md`.
 - A máquina de teste tem uma MFT real de 3,7 GB / ~3,8 milhões de registros — varredura completa leva ~80-100s. Documentado em `spec.md` do `recuperacao-ntfs`.
 - `recuperacao-fat` ainda não foi testada num pendrive real — tudo que existe hoje é validado só com bytes sintéticos (`tests/fat_builder.py`). A reconstrução de nome longo (LFN) do FAT32 e a suposição de contiguidade de clusters são as partes com maior risco de comportamento diferente num disco de verdade.
-- `git init` feito, sem commits.
+- Projeto publicado como público em **https://github.com/ivo-junior/recuperador-arquivos** (2026-12-29), commit inicial com todo o código, testes e `.specs/`. `.claude/` e `.agents/` ficam fora do repositório (configuração particular, não faz parte do projeto). Licença MIT.
 
 <!-- @sdd-state -->
 ```yaml
